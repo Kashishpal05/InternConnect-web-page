@@ -1,0 +1,199 @@
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #e8f5e9;
+    color: #1b5e20;
+}
+
+
+header {
+    background-color: #1b5e20;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
+
+header p {
+    font-size: 15px;
+    color: #a5d6a7;
+}
+
+
+main {
+    background-color: #f1f8e9;
+}
+
+main h2 {
+    font-size: 26px;
+    color: #1b5e20;
+    font-family: Georgia, serif;
+}
+
+
+fieldset {
+    background-color: #ffffff;
+    color: #2e7d32;
+    font-size: 15px;
+}
+
+
+legend {
+    color: #1b5e20;
+    font-size: 20px;
+    font-family: Georgia, serif;
+    background-color: #c8e6c9;
+}
+
+
+label {
+    color: #2e7d32;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+
+input {
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    color: #1b5e20;
+    background-color: #f9fbe7;
+}
+
+
+#name {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+
+textarea {
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    color: #1b5e20;
+    background-color: #f9fbe7;
+}
+
+
+button {
+    background-color: #2e7d32;
+    color: #ffffff;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+button:hover {
+    background-color: #1b5e20;
+    color: #ffffff;
+}
+
+
+footer {
+    background-color: #1b5e20;
+    color: #a5d6a7;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    padding: 25px 40px;
+}
+
+main {
+    padding: 20px 40px;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+fieldset {
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    border: 2px solid #a5d6a7;
+}
+
+legend {
+    padding: 5px 12px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"] {
+    display: block;
+    width: 95%;
+    padding: 8px 10px;
+    border: 1px solid #a5d6a7;
+}
+
+.radio-group {
+    margin-top: 8px;
+}
+
+.radio-group input {
+    display: inline;
+    width: auto;
+    margin-right: 5px;
+}
+
+.radio-group label {
+    display: inline;
+    margin-top: 0;
+    margin-right: 20px;
+    color: #2e7d32;
+    font-size: 15px;
+}
+
+input[type="range"] {
+    display: block;
+    width: 50%;
+    margin-top: 8px;
+}
+
+input[type="text"]#skills,
+input[type="text"]#college {
+    display: block;
+    width: 95%;
+    padding: 8px 10px;
+    border: 1px solid #a5d6a7;
+}
+
+textarea {
+    display: block;
+    width: 95%;
+    padding: 8px 10px;
+    border: 1px solid #a5d6a7;
+    margin-top: 5px;
+}
+
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 45px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    padding: 18px 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 15px;
+    color: #388e3c;
+}
